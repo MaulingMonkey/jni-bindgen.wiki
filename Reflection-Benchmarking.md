@@ -6,7 +6,7 @@ C:\local\jni-bindgen\jni-bindgen-reflection>cargo test --release -- --nocapture
 
 | path                                  | load jdk      | Object    | Object2   | gather all    | deserialize   |
 | ------------------------------------- | -------------:| ---------:| ---------:| -------------:| -------------:|
-| Android |
+| **Android** |
 | android-7                 |  3.983 ms     | 0.147 ms  | 0.002 ms  |  58.679 ms    |   177.670 ms  |
 | android-8                 |  3.768 ms     | 0.125 ms  | 0.003 ms  |  59.866 ms    |   182.848 ms  |
 | android-9                 |  4.776 ms     | 0.184 ms  | 0.002 ms  |  68.461 ms    |   193.941 ms  |
@@ -30,11 +30,11 @@ C:\local\jni-bindgen\jni-bindgen-reflection>cargo test --release -- --nocapture
 | android-27                | 10.345 ms     | 0.159 ms  | 0.002 ms  | 152.512 ms    |   338.543 ms  |
 | android-28                | 11.453 ms     | 0.173 ms  | 0.002 ms  | 150.432 ms    |   356.915 ms  |
 | android-29                | 11.114 ms     | 0.145 ms  | 0.004 ms  | 143.123 ms    |   376.452 ms  |
-| Java |
+| **Java** |
 | jdk-13.0.1                |  0.698 ms     | 0.116 ms  | 0.040 ms  |  17.558 ms    | 2,518.425 ms  |
 | jdk1.8.0_231              | 17.645 ms     | 0.133 ms  | 0.002 ms  | 163.288 ms    | 1,455.125 ms  |
 | jre1.8.0_241              | 17.546 ms     | 0.075 ms  | 0.002 ms  | 160.636 ms    | 1,354.947 ms  |
-| AdoptOpenJDK |
+| **AdoptOpenJDK** |
 | jdk-13.0.1.9-hotspot      |  1.381 ms     | 0.128 ms  | 0.020 ms  |  18.655 ms    | 2,584.032 ms  |
 | jdk-13.0.1.9-openj9       |  0.902 ms     | 0.198 ms  | 0.074 ms  |  15.327 ms    | 2,238.280 ms  |
 | jdk-8.0.232.09-hotspot    | 17.525 ms     | 0.139 ms  | 0.002 ms  | 161.291 ms    | 1,472.840 ms  |
